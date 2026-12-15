@@ -14,6 +14,9 @@
 | 网页截图 | [page-shot](page-shot/) | 多标签页 / 分页 / 超长滚动网页的逐页整页截图 |
 | 文献溯源 | [lit-source-search](lit-source-search/) | 为文档条目检索英文学术文献依据，每轮输出 5 篇候选后暂停 |
 | 全自动模式 | [autonomous-mode](autonomous-mode/) | 长任务的授权式工作模式：方案照走、细节自决，只有四类硬停，收尾交一份「决策＋结果」文档 |
+| 白话重述 | [bro](bro/) | 把上一条回复改用平实语言重述，保留结论、因果、限制与数字口径 |
+| 动手前复述 | [iyow](iyow/) | 动手前用自己的话复述目标、问题与验收标准，等待确认后再执行 |
+| 术语命名 | [reframe](reframe/) | 为正在做的事情匹配有真实出处的专业术语，并从相邻领域借词 |
 
 各目录包含：
 
@@ -86,7 +89,16 @@ bolo-skill-kit/
 ├── lit-source-search/
 │   ├── SKILL.md
 │   └── README.md
-└── autonomous-mode/
+├── autonomous-mode/
+│   ├── SKILL.md
+│   └── README.md
+├── bro/
+│   ├── SKILL.md
+│   └── README.md
+├── iyow/
+│   ├── SKILL.md
+│   └── README.md
+└── reframe/
     ├── SKILL.md
     └── README.md
 ```
